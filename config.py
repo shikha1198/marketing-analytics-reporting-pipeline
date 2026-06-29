@@ -1,0 +1,1 @@
+REPORT_MONTH = "2026-06"
